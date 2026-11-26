@@ -1,0 +1,549 @@
+{
+  "base": {
+    "registros": 2111,
+    "duplicados_exatos": 24,
+    "sinteticos": 1596,
+    "reais": 515,
+    "por_nivel": {
+      "Insufficient_Weight": {
+        "reais": 40,
+        "sinteticos": 232
+      },
+      "Normal_Weight": {
+        "reais": 287,
+        "sinteticos": 0
+      },
+      "Overweight_Level_I": {
+        "reais": 69,
+        "sinteticos": 221
+      },
+      "Overweight_Level_II": {
+        "reais": 58,
+        "sinteticos": 232
+      },
+      "Obesity_Type_I": {
+        "reais": 47,
+        "sinteticos": 304
+      },
+      "Obesity_Type_II": {
+        "reais": 11,
+        "sinteticos": 286
+      },
+      "Obesity_Type_III": {
+        "reais": 3,
+        "sinteticos": 321
+      }
+    }
+  },
+  "holdout": {
+    "geral": {
+      "n": 423,
+      "acuracia": 0.8392434988179669,
+      "acuracia_balanceada": 0.8371036006503987,
+      "f1_macro": 0.8373289444415273,
+      "acerto_ate_1_nivel": 0.9290780141843972
+    },
+    "reais": {
+      "n": 110,
+      "acuracia": 0.5909090909090909,
+      "acuracia_balanceada": 0.42181355300740986,
+      "f1_macro": 0.43108918208431696,
+      "acerto_ate_1_nivel": 0.8545454545454545
+    },
+    "sinteticos": {
+      "n": 313,
+      "acuracia": 0.9265175718849841,
+      "acuracia_balanceada": 0.9210361637572003,
+      "f1_macro": 0.7939390145258634,
+      "acerto_ate_1_nivel": 0.9552715654952076
+    }
+  },
+  "comparacao": [
+    {
+      "modelo": "Regressão logística",
+      "smote": false,
+      "acuracia_media": 0.5674890479871826,
+      "acuracia_dp": 0.022961507503718472,
+      "acuracia_balanceada": 0.5574346776102408,
+      "f1_macro": 0.5340841403431029
+    },
+    {
+      "modelo": "Regressão logística",
+      "smote": true,
+      "acuracia_media": 0.5816969737711897,
+      "acuracia_dp": 0.021800717887690505,
+      "acuracia_balanceada": 0.5737221075399235,
+      "f1_macro": 0.5524925302113364
+    },
+    {
+      "modelo": "Árvore de decisão",
+      "smote": false,
+      "acuracia_media": 0.7584114819669926,
+      "acuracia_dp": 0.013758773461517514,
+      "acuracia_balanceada": 0.7549179028122232,
+      "f1_macro": 0.7508177766663546
+    },
+    {
+      "modelo": "Árvore de decisão",
+      "smote": true,
+      "acuracia_media": 0.7603060961536307,
+      "acuracia_dp": 0.01562801244992749,
+      "acuracia_balanceada": 0.7560868301122439,
+      "f1_macro": 0.7536718026780402
+    },
+    {
+      "modelo": "Random Forest",
+      "smote": false,
+      "acuracia_media": 0.8327652852004974,
+      "acuracia_dp": 0.01691882639470014,
+      "acuracia_balanceada": 0.8291326277143535,
+      "f1_macro": 0.828023698992207
+    },
+    {
+      "modelo": "Random Forest",
+      "smote": true,
+      "acuracia_media": 0.835608887096232,
+      "acuracia_dp": 0.016299334435871424,
+      "acuracia_balanceada": 0.8326435164201756,
+      "f1_macro": 0.8312628661453576
+    },
+    {
+      "modelo": "XGBoost",
+      "smote": false,
+      "acuracia_media": 0.8304000985961256,
+      "acuracia_dp": 0.01709691736599157,
+      "acuracia_balanceada": 0.8272126045293737,
+      "f1_macro": 0.8257221936627877
+    },
+    {
+      "modelo": "XGBoost",
+      "smote": true,
+      "acuracia_media": 0.830871791424378,
+      "acuracia_dp": 0.01915403489653923,
+      "acuracia_balanceada": 0.8277734156278937,
+      "f1_macro": 0.8264416395725072
+    },
+    {
+      "modelo": "Random Forest (parâmetros do estudo)",
+      "smote": false,
+      "acuracia_media": 0.8322980740143189,
+      "acuracia_dp": 0.012135901433075023,
+      "acuracia_balanceada": 0.8290903846599539,
+      "f1_macro": 0.8280068126058
+    },
+    {
+      "modelo": "Random Forest (parâmetros do estudo)",
+      "smote": true,
+      "acuracia_media": 0.8337176341411494,
+      "acuracia_dp": 0.015337816240252163,
+      "acuracia_balanceada": 0.8306203392431406,
+      "f1_macro": 0.8294780761887728
+    }
+  ],
+  "baseline_classe_majoritaria": 0.16627228216418496,
+  "cv": {
+    "geral": {
+      "n": 2111,
+      "acuracia": 0.832306963524396,
+      "acuracia_balanceada": 0.8290445912226332,
+      "f1_macro": 0.8284818947495423,
+      "acerto_ate_1_nivel": 0.9265750828991
+    },
+    "reais": {
+      "n": 515,
+      "acuracia": 0.5689320388349515,
+      "acuracia_balanceada": 0.46261589484792737,
+      "f1_macro": 0.4736993578243162,
+      "acerto_ate_1_nivel": 0.8194174757281554
+    },
+    "sinteticos": {
+      "n": 1596,
+      "acuracia": 0.9172932330827067,
+      "acuracia_balanceada": 0.910450810799108,
+      "f1_macro": 0.7866874783808889,
+      "acerto_ate_1_nivel": 0.9611528822055138
+    }
+  },
+  "recall_por_nivel": [
+    {
+      "nivel": "Insufficient_Weight",
+      "size_real": 40.0,
+      "size_sintetico": 232.0,
+      "mean_real": 0.55,
+      "mean_sintetico": 0.9397
+    },
+    {
+      "nivel": "Normal_Weight",
+      "size_real": 287.0,
+      "size_sintetico": NaN,
+      "mean_real": 0.6551,
+      "mean_sintetico": NaN
+    },
+    {
+      "nivel": "Overweight_Level_I",
+      "size_real": 69.0,
+      "size_sintetico": 221.0,
+      "mean_real": 0.4493,
+      "mean_sintetico": 0.8507
+    },
+    {
+      "nivel": "Overweight_Level_II",
+      "size_real": 58.0,
+      "size_sintetico": 232.0,
+      "mean_real": 0.4828,
+      "mean_sintetico": 0.8103
+    },
+    {
+      "nivel": "Obesity_Type_I",
+      "size_real": 47.0,
+      "size_sintetico": 304.0,
+      "mean_real": 0.4043,
+      "mean_sintetico": 0.9145
+    },
+    {
+      "nivel": "Obesity_Type_II",
+      "size_real": 11.0,
+      "size_sintetico": 286.0,
+      "mean_real": 0.3636,
+      "mean_sintetico": 0.9476
+    },
+    {
+      "nivel": "Obesity_Type_III",
+      "size_real": 3.0,
+      "size_sintetico": 321.0,
+      "mean_real": 0.3333,
+      "mean_sintetico": 1.0
+    }
+  ],
+  "matriz_confusao": {
+    "geral": [
+      [
+        0.8824,
+        0.0772,
+        0.0074,
+        0.0221,
+        0.0074,
+        0.0037,
+        0.0
+      ],
+      [
+        0.1115,
+        0.6551,
+        0.0976,
+        0.0557,
+        0.0627,
+        0.0174,
+        0.0
+      ],
+      [
+        0.0034,
+        0.1345,
+        0.7552,
+        0.0517,
+        0.0414,
+        0.0138,
+        0.0
+      ],
+      [
+        0.031,
+        0.0621,
+        0.0448,
+        0.7448,
+        0.0621,
+        0.0517,
+        0.0034
+      ],
+      [
+        0.0028,
+        0.0541,
+        0.0285,
+        0.0456,
+        0.8462,
+        0.0199,
+        0.0028
+      ],
+      [
+        0.0034,
+        0.0101,
+        0.0034,
+        0.0236,
+        0.0337,
+        0.9259,
+        0.0
+      ],
+      [
+        0.0,
+        0.0031,
+        0.0,
+        0.0031,
+        0.0,
+        0.0,
+        0.9938
+      ]
+    ],
+    "reais": [
+      [
+        0.55,
+        0.35,
+        0.025,
+        0.025,
+        0.025,
+        0.025,
+        0.0
+      ],
+      [
+        0.1115,
+        0.6551,
+        0.0976,
+        0.0557,
+        0.0627,
+        0.0174,
+        0.0
+      ],
+      [
+        0.0,
+        0.4493,
+        0.4493,
+        0.058,
+        0.0435,
+        0.0,
+        0.0
+      ],
+      [
+        0.0517,
+        0.2931,
+        0.069,
+        0.4828,
+        0.0862,
+        0.0172,
+        0.0
+      ],
+      [
+        0.0213,
+        0.3191,
+        0.0851,
+        0.1702,
+        0.4043,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.2727,
+        0.0,
+        0.0909,
+        0.2727,
+        0.3636,
+        0.0
+      ],
+      [
+        0.0,
+        0.3333,
+        0.0,
+        0.3333,
+        0.0,
+        0.0,
+        0.3333
+      ]
+    ]
+  },
+  "somente_reais": {
+    "n": 515,
+    "acuracia": 0.5650485436893203,
+    "acuracia_balanceada": 0.22894977839125513,
+    "f1_macro": 0.24339440395240022,
+    "acerto_ate_1_nivel": 0.7825242718446602,
+    "acuracia_classe_majoritaria": 0.5572815533980583
+  },
+  "treino_sintetico_teste_real": {
+    "n": 515,
+    "acuracia": 0.26990291262135924,
+    "acuracia_balanceada": 0.4842608917978149,
+    "f1_macro": 0.332753184422244,
+    "acerto_ate_1_nivel": 0.7553398058252427
+  },
+  "detector_sintetico_auc": 0.944890137966275,
+  "binario": {
+    "geral": {
+      "n": 2111,
+      "prevalencia": 0.4604452865940313,
+      "acuracia": 0.9379441023211748,
+      "acuracia_classe_majoritaria": 0.5395547134059687,
+      "recall": 0.9320987654320988,
+      "precisao": 0.933058702368692,
+      "roc_auc": 0.9813834783959648
+    },
+    "reais": {
+      "n": 515,
+      "prevalencia": 0.11844660194174757,
+      "acuracia": 0.8737864077669902,
+      "acuracia_classe_majoritaria": 0.8815533980582524,
+      "recall": 0.3770491803278688,
+      "precisao": 0.46,
+      "roc_auc": 0.8201776558099226
+    },
+    "sinteticos": {
+      "n": 1596,
+      "prevalencia": 0.5708020050125313,
+      "acuracia": 0.9586466165413534,
+      "acuracia_classe_majoritaria": 0.5708020050125313,
+      "recall": 0.969264544456641,
+      "precisao": 0.9587404994571118,
+      "roc_auc": 0.9917624812710826
+    }
+  },
+  "importancia": [
+    {
+      "variavel": "Gender",
+      "rotulo": "Gênero",
+      "queda_acuracia": 0.2486997635933806,
+      "dp": 0.01720416586161725
+    },
+    {
+      "variavel": "Age",
+      "rotulo": "Idade",
+      "queda_acuracia": 0.2449172576832151,
+      "dp": 0.018500234086537917
+    },
+    {
+      "variavel": "Height",
+      "rotulo": "Altura (m)",
+      "queda_acuracia": 0.16548463356973997,
+      "dp": 0.014005969970306047
+    },
+    {
+      "variavel": "CALC",
+      "rotulo": "Com que frequência bebe álcool?",
+      "queda_acuracia": 0.15791962174940896,
+      "dp": 0.012939888589507354
+    },
+    {
+      "variavel": "family_history",
+      "rotulo": "Algum familiar tem ou teve excesso de peso?",
+      "queda_acuracia": 0.150354609929078,
+      "dp": 0.009198617710800827
+    },
+    {
+      "variavel": "FCVC",
+      "rotulo": "Costuma comer vegetais nas refeições?",
+      "queda_acuracia": 0.14468085106382977,
+      "dp": 0.015602836879432648
+    },
+    {
+      "variavel": "MTRANS",
+      "rotulo": "Meio de transporte habitual",
+      "queda_acuracia": 0.12565011820330968,
+      "dp": 0.012130101736146244
+    },
+    {
+      "variavel": "NCP",
+      "rotulo": "Quantas refeições principais faz por dia?",
+      "queda_acuracia": 0.09208037825059104,
+      "dp": 0.010263287828066197
+    },
+    {
+      "variavel": "CAEC",
+      "rotulo": "Come entre as refeições?",
+      "queda_acuracia": 0.08936170212765956,
+      "dp": 0.01454621282545168
+    },
+    {
+      "variavel": "FAF",
+      "rotulo": "Com que frequência pratica atividade física?",
+      "queda_acuracia": 0.05047281323877064,
+      "dp": 0.008694976326999062
+    },
+    {
+      "variavel": "CH2O",
+      "rotulo": "Quanta água bebe por dia?",
+      "queda_acuracia": 0.03640661938534276,
+      "dp": 0.006948907071725305
+    },
+    {
+      "variavel": "FAVC",
+      "rotulo": "Come alimentos muito calóricos com frequência?",
+      "queda_acuracia": 0.0195035460992908,
+      "dp": 0.00629370189691448
+    },
+    {
+      "variavel": "SCC",
+      "rotulo": "Monitora as calorias que ingere?",
+      "queda_acuracia": 0.006855791962174951,
+      "dp": 0.0010304725634847944
+    },
+    {
+      "variavel": "SMOKE",
+      "rotulo": "Fuma?",
+      "queda_acuracia": -0.00023640661938534313,
+      "dp": 0.0007092198581560294
+    }
+  ],
+  "artefatos": {
+    "genero_por_nivel": {
+      "Insufficient_Weight": {
+        "Female": 173,
+        "Male": 99
+      },
+      "Normal_Weight": {
+        "Female": 141,
+        "Male": 146
+      },
+      "Overweight_Level_I": {
+        "Female": 145,
+        "Male": 145
+      },
+      "Overweight_Level_II": {
+        "Female": 103,
+        "Male": 187
+      },
+      "Obesity_Type_I": {
+        "Female": 156,
+        "Male": 195
+      },
+      "Obesity_Type_II": {
+        "Female": 2,
+        "Male": 295
+      },
+      "Obesity_Type_III": {
+        "Female": 323,
+        "Male": 1
+      }
+    },
+    "fcvc_sinteticos_obesidade_iii": {
+      "3": 321
+    }
+  },
+  "sem_genero_fcvc": {
+    "geral": {
+      "n": 2111,
+      "acuracia": 0.7991473235433444,
+      "acuracia_balanceada": 0.7973147031739393,
+      "f1_macro": 0.7963594439688066,
+      "acerto_ate_1_nivel": 0.8872572240644244
+    },
+    "reais": {
+      "n": 515,
+      "acuracia": 0.5631067961165048,
+      "acuracia_balanceada": 0.475760960302093,
+      "f1_macro": 0.44732171343959937,
+      "acerto_ate_1_nivel": 0.7902912621359224
+    },
+    "sinteticos": {
+      "n": 1596,
+      "acuracia": 0.87531328320802,
+      "acuracia_balanceada": 0.8706812922762247,
+      "f1_macro": 0.7530611408837767,
+      "acerto_ate_1_nivel": 0.918546365914787
+    }
+  },
+  "niveis": [
+    "Insufficient_Weight",
+    "Normal_Weight",
+    "Overweight_Level_I",
+    "Overweight_Level_II",
+    "Obesity_Type_I",
+    "Obesity_Type_II",
+    "Obesity_Type_III"
+  ],
+  "tempo_execucao_s": 89.3
+}
