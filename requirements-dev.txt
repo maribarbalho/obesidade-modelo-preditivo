@@ -1,0 +1,7 @@
+# Reprodução completa: treino, notebook, figuras e testes
+-r requirements.txt
+matplotlib==3.11.2
+pytest==9.2.0
+nbformat
+nbclient
+ipykernel

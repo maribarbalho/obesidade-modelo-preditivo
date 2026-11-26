@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+models/
+*.joblib
+*.pkl
+.streamlit/secrets.toml
+.env
+credentials*.json
+token*.json
+.DS_Store
+Thumbs.db
