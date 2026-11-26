@@ -167,7 +167,9 @@ def main() -> dict:
     m["niveis"] = LEVELS
     m["tempo_execucao_s"] = round(time.time() - t0, 1)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    (REPORTS_DIR / "metrics.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
+    (REPORTS_DIR / "metrics.json").write_text(
+        json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
     print(f"Métricas salvas em {REPORTS_DIR / 'metrics.json'} ({m['tempo_execucao_s']} s)")
     return m
 
