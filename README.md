@@ -2,6 +2,8 @@
 
 **Um modelo com 83% de acurácia. Ele se sustenta fora da base de treino?**
 
+**[Abrir o app interativo ↗](https://obesidade-modelo-preditivo-26ngqvzumexehsfeqsbkjm.streamlit.app/)**
+
 Revisão do modelo de machine learning do Tech Challenge da Fase 4 (pós-graduação em Data Analytics, FIAP). O desafio pedia um modelo que ajudasse uma equipe médica a prever o nível de obesidade de uma pessoa. Este repositório refaz o modelo com validação correta e mostra que a acurácia original depende, sobretudo, dos registros gerados artificialmente que compõem a base.
 
 Complementa o painel em Power BI [Obesidade em Dados](https://maribarbalho.github.io/projetos/analise-obesidade) ([repositório](https://github.com/maribarbalho/obesidade-em-dados)).
@@ -44,7 +46,7 @@ Mantido do original: o peso fica fora do modelo (o alvo é derivado do IMC), a v
 
 ## Aplicação
 
-O app em Streamlit (`app/streamlit_app.py`) tem quatro abas:
+O [app em Streamlit](https://obesidade-modelo-preditivo-26ngqvzumexehsfeqsbkjm.streamlit.app/) (`app/streamlit_app.py`, publicado no Streamlit Community Cloud) tem quatro abas:
 
 - **O achado:** acerto por nível em registros reais e sintéticos e a composição da base.
 - **Por que acontece:** os artefatos do gerador, o teste de sensibilidade e a importância por permutação.
